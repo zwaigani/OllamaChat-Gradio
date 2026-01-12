@@ -47,6 +47,8 @@ chmod +x ./ollama-chat.sh
 ./ollama-chat.sh
 ```
 
+Note: The app entrypoint is `ollama_chat.py` (kept compatible with the older `ollma.py`).
+
 By default, Gradio starts at `http://0.0.0.0:7861`.
 
 ## Environment variables / 環境変数
@@ -74,3 +76,14 @@ Typically, placing the `.desktop` file under `~/.local/share/applications/` make
 ## Notes / 注意
 
 - Do not commit model weights; pull them via Ollama and follow each model's license.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
+（日本語）MIT License（[LICENSE](LICENSE)）。
+
+## Changelog / Releases
+
+- Changes are tracked in [CHANGELOG.md](CHANGELOG.md).
+- For a new release: update `CHANGELOG.md`, create a git tag (e.g. `v1.0.1`), then publish a GitHub Release for that tag.
