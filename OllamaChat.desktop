@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Ollama Chat (Gradio)
+Comment=Launch local Ollama Gradio UI
+Exec=bash -lc "$HOME/Downloads/OllamaChat-Gradio/ollama-chat.sh"
+Icon=utilities-terminal
+Terminal=true
+Categories=Development;
